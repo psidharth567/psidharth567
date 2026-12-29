@@ -18,5 +18,5 @@
   [paper](https://arxiv.org/abs/2605.15338) · [code](https://github.com/ivaxi0s/LLM-agent-memory-poisoning)
 - **PersistBench: When Should Long-Term Memories Be Forgotten by LLMs?** (ICML 2026)
   [paper](https://arxiv.org/abs/2602.01146) · [code](https://github.com/ivaxi0s/PersistBench)
-- **Mark My Words: A Robust Multilingual Model for Punctuation in Text and Speech Transcripts** (2025)
-  [paper](https://arxiv.org/abs/2506.03793) · [code](https://github.com/psidharth567/cadence-punctuation) · [model](https://huggingface.co/ai4bharat/Cadence)
+- **Mark My Words: A Robust Multilingual Model for Punctuation in Text and Speech Transcripts** (Findings of IJCNLP-AACL 2025)
+  [paper](https://aclanthology.org/2025.findings-ijcnlp.110/) · [code](https://github.com/psidharth567/cadence-punctuation) · [model](https://huggingface.co/ai4bharat/Cadence)
