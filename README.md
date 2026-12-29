@@ -1,7 +1,5 @@
 # Sidharth Pulipaka
 
-I work on the safety of LLM agents, mainly what goes wrong when models have long-term memory, and I build tools for training and serving open models.
-
 ## Tools
 
 | Project | What it does |
@@ -12,6 +10,8 @@ I work on the safety of LLM agents, mainly what goes wrong when models have long
 
 ## Papers
 
+- **FIGS: Evaluating Multi-Turn Sycophancy Without Penalizing Empathy** (ICLR 2027)
+  [code](https://github.com/compass-group-tue/FIGSBench) · [dataset](https://huggingface.co/datasets/compass-group-tue/FIGSBench)
 - **Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents** (2026)
   [paper](https://arxiv.org/abs/2609.35576) · [code](https://github.com/psidharth567/Share-Borne-Virus)
 - **Hidden in Memory: Sleeper Memory Poisoning in LLM Agents** (2026)
